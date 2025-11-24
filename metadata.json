@@ -1,0 +1,5 @@
+{
+  "name": "MagicLight-Clone",
+  "description": "A high-fidelity AI video creation platform prototype featuring dark mode aesthetics, storyboard management, and simulated generative AI workflows using React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
